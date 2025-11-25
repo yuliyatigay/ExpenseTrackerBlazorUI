@@ -1,0 +1,34 @@
+@page "/Categories"
+@rendermode InteractiveServer 
+<h3>Categories</h3>
+<a href="CreateCategory"
+   class="btn btn-primary btn-icon" title="Create">Add
+    <i class="bi bi-plus-square"></i>
+</a>
+<table class="table">
+    <thead>
+    <th>Name</th>
+    <th>Type</th>
+    <th>Action</th>
+    </thead>
+    <tbody>
+    @foreach (var category in categories)
+    {
+        <tr>
+            <td>@category.Name</td>
+            <td>@category.CategoryTypes</td>
+            <td>
+                <div class="d-flex gap-2">
+                    <a href="EditCategory/@category.Id" class="btn btn-primary btn-icon">
+                        <i class="bi bi-pencil-square"></i>
+                    </a>
+                    <button type="button" class="btn btn-danger btn-icon"
+                            @onclick="() => DeleteAsync(category.Id)">
+                        <i class="bi bi-trash3"></i>
+                    </button>
+                </div>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>

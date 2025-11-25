@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccess", "DataAccess\DataAccess.csproj", "{E246F38D-9AEF-4C82-BAD8-5EAAC480F7EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csproj", "{358AFB47-3188-46B7-8C5B-D6713E0A986D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpenseTrackerUI", "ExpenseTrackerUI\ExpenseTrackerUI.csproj", "{7C255550-CEBA-4503-8BD2-6D29B1A8D86F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E246F38D-9AEF-4C82-BAD8-5EAAC480F7EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E246F38D-9AEF-4C82-BAD8-5EAAC480F7EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E246F38D-9AEF-4C82-BAD8-5EAAC480F7EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E246F38D-9AEF-4C82-BAD8-5EAAC480F7EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{358AFB47-3188-46B7-8C5B-D6713E0A986D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{358AFB47-3188-46B7-8C5B-D6713E0A986D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{358AFB47-3188-46B7-8C5B-D6713E0A986D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{358AFB47-3188-46B7-8C5B-D6713E0A986D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C255550-CEBA-4503-8BD2-6D29B1A8D86F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C255550-CEBA-4503-8BD2-6D29B1A8D86F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C255550-CEBA-4503-8BD2-6D29B1A8D86F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C255550-CEBA-4503-8BD2-6D29B1A8D86F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

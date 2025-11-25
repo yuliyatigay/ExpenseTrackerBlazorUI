@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <RootNamespace>ExpenseTrackerUI</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\DataAccess\DataAccess.csproj" />
+      <ProjectReference Include="..\Domain\Domain.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.22" />
+      <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.1" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <_ContentIncludedByDefault Remove="Components\Pages\ReportPage\Reports.razor" />
+      <_ContentIncludedByDefault Remove="Components\Pages\OperationPage\CreateOperation.razor" />
+      <_ContentIncludedByDefault Remove="Components\Pages\OperationPage\EditOperation.razor" />
+      <_ContentIncludedByDefault Remove="Components\Pages\OperationPage\Operations.razor" />
+    </ItemGroup>
+
+</Project>
