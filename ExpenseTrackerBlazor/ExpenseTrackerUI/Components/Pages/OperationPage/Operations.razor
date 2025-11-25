@@ -1,0 +1,60 @@
+@page "/Operations"
+@using Microsoft.AspNetCore.Components.Authorization
+
+<h3 style="margin-left: 10px">Operations</h3>
+<AuthorizeView>
+    <Authorized>
+        <div style="margin-left: 10px;margin-top: 20px">
+            <a href="CreateOperation"
+               class="btn btn-primary btn-icon" title="Create">Add
+                <i class="bi bi-plus-square"></i>
+            </a>
+        </div>
+        <table class="table">
+            <thead>
+            <tr>
+                <th>Description</th>
+                <th>Date</th>
+                <th>Amount</th>
+                <th>Category name</th>
+                <th>Category type</th>
+                <th>Action</th>
+            </tr>
+            </thead>
+            <tbody>
+            @foreach (var operation in items)
+            {
+                <tr>
+                    <td>@operation.Description</td>
+                    <td>@operation.Date.ToString("yyyy-MM-dd")</td>
+                    <td>@operation.Amount</td>
+                    <td>
+                        @if (operation.Category != null)
+                        {@operation.Category.Name}
+               
+                    </td>
+                    <td>
+                        @if (operation.Category != null)
+                        @operation.Category.CategoryTypes
+                    </td>
+                    <td>
+                        <div class="d-flex gap-2">
+                            <a href="EditOperation/@operation.Id"
+                               class="btn btn-primary btn-icon" title="Edit">
+                                <i class="bi bi-pencil-square"></i>
+                            </a>
+                            <button type="submit" class="btn btn-danger btn-icon" title="Delete"
+                                    @onclick="() => DeleteAsync(operation.Id)">
+                                <i class="bi bi-trash3"></i>
+                            </button>    
+                        </div>
+                    </td>
+                </tr>
+            }
+            </tbody>
+        </table>
+    </Authorized>
+    <NotAuthorized>
+        <p>You are not authorized</p>
+    </NotAuthorized>
+</AuthorizeView>
